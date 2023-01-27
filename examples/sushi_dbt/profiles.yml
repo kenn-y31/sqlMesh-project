@@ -1,13 +1,13 @@
 sushi:
   outputs:
     dev:
-      account: redacted_account
+      account: {{ env_var('SNOWFLAKE_ACCOUNT') }}
       database: sushi
-      password: redacted_password
-      role: accountadmin
+      password: {{ env_var('SNOWFLAKE_PASSWORD') }}
+      role: {{ env_var('SNOWFLAKE_ROLE') }}
       schema: sushi
       threads: 1
       type: snowflake
-      user: redacted_user
-      warehouse: redacted_warehouse
+      user: {{ env_var('SNOWFLAKE_USER') }}
+      warehouse: {{ env_var('SNOWFLAKE_WAREHOUSE') }}
   target: dev
