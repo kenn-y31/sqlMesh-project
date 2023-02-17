@@ -23,6 +23,8 @@ models:
   +start: Jan 1 2022
   sushi:
     +materialized: table
+  customers:
+    +materialized: table
 
 vars:
   top_waiters_limit: 10
